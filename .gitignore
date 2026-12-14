@@ -1,0 +1,26 @@
+# Gradle & Android Studio caches / machine-specific config
+**/.gradle/
+**/.kotlin/
+**/build/
+**/.cxx/
+**/local.properties
+.idea/
+*.iml
+captures/
+
+# Keystores & compiled artifacts
+*.jks
+*.keystore
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Vendor hardware installers, archives & extracted ISO bundles (>100 MB GitHub limit)
+Hardware res/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
